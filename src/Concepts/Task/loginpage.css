@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dcd6f7, #c8c2f0);
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 900px;
+  height: 520px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+.left {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.left h2 {
+  margin-bottom: 5px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.left p {
+  color: gray;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.left input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #f1f1f1;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(to right, #6a5af9, #7b6cf6);
+  color: white;
+  font-weight: bold;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.other {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: none;
+  border-radius: 10px;
+  background: #f1f1f1;
+}
+
+.icon {
+  position: absolute;
+  left: 12px;
+  top: 34%;
+  transform: translateY(-50%);
+  color: gray;
+}
+
+.google, .facebook {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.google-icon {
+  /* color: #db4437;    */
+  font-size: 18px;
+}
+
+.facebook-icon {
+  color: #1877f2;   
+  font-size: 18px;
+}
+
+
+
+/* .google,
+.facebook {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+} */
+
+
+/* .right {
+  width: 50%;
+  background: linear-gradient(to bottom right, #5f4cf3, #7a6cf6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right img {
+    border-radius: 10px;
+  width: 160px;
+
+}
+.inner-right{
+    border-radius: 10px;
+  width: 260px;
+  background-color: rgb(74, 134, 208);
+  display: flex;
+  justify-content: end;
+  align-items: end;;
+}  */
