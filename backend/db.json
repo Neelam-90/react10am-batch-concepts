@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "Neelam",
+      "age": "22",
+      "email": "neelamswain26@gmail.com",
+      "password": "Neetu",
+      "dob": "26/12/2003",
+      "city": "bbsr",
+      "gender": "female"
+    },
+    {
+      "id": "1a7e",
+      "username": "Nee",
+      "age": "22",
+      "email": "neelamswain26@gmail.com",
+      "password": "123",
+      "dob": "2026-03-07",
+      "city": "Delhi",
+      "gender": "Female"
+    }
+  ],
+  "notes": [
+    {
+      "id": "9ed3",
+      "title": "java",
+      "description": "gfigf",
+      "category": ""
+    },
+    {
+      "id": "e8b7",
+      "title": "python",
+      "description": "jbfjkbfbghfbghfbhfbjhfbg",
+      "category": ""
+    },
+    {
+      "id": "d55c",
+      "title": "jfbf",
+      "description": "fgjkfgbkd",
+      "category": ""
+    },
+    {
+      "id": "86b1",
+      "title": "abcd",
+      "description": "sersylhlj",
+      "category": "",
+      "userId": "1"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

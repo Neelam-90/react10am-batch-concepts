@@ -3,8 +3,12 @@
 
 // import ReactFragments from "./Concepts/fragments/ReactFragments";
 // import ListAndKeys from "./Concepts/listandkeys/ListAndKeys";
-import HooksHome from "./Concepts/Hooks/HooksHome";
+// import HooksHome from "./Concepts/Hooks/HooksHome";
 import { ToastContainer } from "react-toastify";
+import UseReducerForm from "./Concepts/Hooks/usereducerhook/UseReducerForm";
+// import CrudOperation from "./Concepts/crudoperation/CrudOperation";
+// import UseStateCase from "./Interview/specialCase/UseStateCase";
+// import UseReducerHook from "./Concepts/Hooks/usereducerhook/UseReducerHook";
 // import ReactOptimization from "./Concepts/optimization/ReactOptimization";
 // import AxiosConcept from "./Concepts/axiosConcept/AxiosConcept";
 // import TailwindCssConcept from "./Concepts/tailwindcssConcept/TailwindCssConcept";
@@ -34,7 +38,7 @@ const App = () => {
       {/* <PropsHome /> */}
       {/* <PropTaskHome/> */}
       {/* <IconsImplement/> */}
-      <HooksHome />
+      {/* <HooksHome /> */}
       {/* <ReactFragments /> */}
       {/* <ListAndKeys /> */}
       {/* <FormHandling /> */}
@@ -47,6 +51,10 @@ const App = () => {
       {/* <ContextApiConcept /> */}
       {/* <HOC /> */}
       {/* <ReactOptimization /> */}
+      {/* <CrudOperation /> */}
+      {/* <UseStateCase /> */}
+      {/* <UseReducerHook /> */}
+      <UseReducerForm />
       <ToastContainer />
     </div>
     //jsx
